@@ -1,0 +1,5 @@
+scripts/parity_aggregate.py	1	1	hiwave-macos
+scripts/parity_lib.py	1	1	hiwave-macos
+scripts/parity_swarm.py	1	1	hiwave-macos
+100pct-pixel-parity-plan.md	1	1	hiwave-macos
+99pctpairtyplan.md	1	1	hiwave-macos

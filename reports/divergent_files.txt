@@ -1,0 +1,5 @@
+Cargo.lock	0.99	hiwave-macos:10 hiwave-linux:1 hiwave-windows:42
+crates/rustkit-engine/src/lib.rs	0.98	hiwave-macos:30 hiwave-linux:1 hiwave-windows:18
+crates/hiwave-app/src/main.rs	0.98	hiwave-macos:11 hiwave-linux:1 hiwave-windows:14
+websuite/captures/article-typography.ppm	0.98	hiwave-macos:2 hiwave-windows:1
+crates/rustkit-layout/src/lib.rs	0.97	hiwave-macos:18 hiwave-linux:1 hiwave-windows:11

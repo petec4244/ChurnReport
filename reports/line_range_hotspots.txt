@@ -1,0 +1,5 @@
+parity-baseline/captures/sticky-scroll.ppm	0-50	163	hiwave-macos
+parity-baseline/baseline_report.json	50-100	150	hiwave-macos
+parity-baseline/captures/css-selectors.ppm	150-200	147	hiwave-macos
+parity-baseline/captures/sticky-scroll.ppm	50-100	138	hiwave-macos
+parity-baseline/captures/sticky-scroll.ppm	100-150	124	hiwave-macos
